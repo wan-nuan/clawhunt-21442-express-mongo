@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2","mongodb":"^6.8.0","mongodb-memory-server":"^10.0.0"},"description":"Independent verifier: concurrency, pagination consistency, CRUD regression","engines":{"node":">=20"},"name":"shop-orders-verifier","private":true,"scripts":{"verify":"node verify.js"},"version":"1.0.0"}
